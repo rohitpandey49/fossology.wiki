@@ -87,7 +87,7 @@ There are three options for you to choose from:
  
 - All years of publications, either as the range (e.g., 2020-2022) or as separate entries (e.g., 2020, 2021, 2022).
  
-## Best practice for licensing information
+## Licensing information syntax we FOLLOW
  
 The licensing information should contain a valid SPDX License Expression describing the licensing of the file.
  
