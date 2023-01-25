@@ -1,5 +1,3 @@
-# Information for GSoC Contributors
-
 Hi student!
 
 Thanks for your interest in our project, FOSSology.
@@ -26,7 +24,7 @@ This page is your entry point to the FOSSology GSoC program.
 
 Keep an eye on this page for updates on our participation in 2023, and let's make some great things happen together!
 
-## Attention all students! 👨‍💻
+# Attention all students! 👨‍💻
 
 Are you ready to take on the challenge of Google Summer of Code with FOSSology?
 
@@ -39,7 +37,7 @@ Are you ready to take on the challenge of Google Summer of Code with FOSSology?
 - If you don't see a project that speaks to you, don't be shy! Reach out to the FOSSology community in the slack channel and propose a new idea.
 - Keep in mind that the Ideas list is updated by GSoC admins, so if you don't see any recent updates, don't hesitate to ping a mentor for more information. Let's make this a summer to remember!
 
-## Begin communication in [Slack](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY) <img src="https://media.giphy.com/media/czsyg3h7B3MMWiX7qW/giphy.gif" width="30">
+## Begin communication in [Slack](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY) <img src="https://media.giphy.com/media/czsyg3h7B3MMWiX7qW/giphy.gif" width="40">
 
 To get started, join our Slack channel and introduce yourself.
 
@@ -89,7 +87,7 @@ There is also a [list of newbie-friendly issues](https://github.com/fossology/fo
 
 > Feel free to contact potential mentors and org admins if you need help with choosing a newbie-friendly issue to tackle.
 
-## GSoC Contributor Proposals <img src="https://media.giphy.com/media/SRwfOby076ipAHpyQA/giphy.gif" width="20">
+## GSoC Contributor Proposals <img src="https://media.giphy.com/media/SRwfOby076ipAHpyQA/giphy.gif" width="30">
 As a GSoC contributor, your proposal is the key to unlocking the doors of opportunity. 
 
 We expect your proposal to be a shining example of all the elements discussed in the [Google Summer of Code Guide](https://google.github.io/gsocguides/student/), particularly the "[Elements of a Quality Proposal](https://google.github.io/gsocguides/student/writing-a-proposal#elements-of-a-quality-proposal)."
@@ -144,8 +142,9 @@ At the end of each coding period, GSoC contributors are expected to:
 
 Past years' blog posts may inspire you. Here are some links:
 
-``https://medium.com/@rohit-pandey/gsoc-2022-final-report-bf1e34440bce``
-``https://medium.com/@shruti-ag/gsoc21-with-fossology-fd97cd2a3924``
+https://medium.com/@rohit-pandey/gsoc-2022-final-report-bf1e34440bce
+
+https://medium.com/@shruti-ag/gsoc21-with-fossology-fd97cd2a3924
 
 ## Post-GSoC
 
@@ -157,7 +156,7 @@ Congratulations on reaching the end of GSoC! You've accomplished so much, and th
 
 So, don't put away your development tools just yet, and keep in touch with the community; there are more opportunities waiting for you.
 
-## FAQs <img src="https://media.giphy.com/media/E1UU9Bercy12KoZMij/giphy.gif" width="25">
+## FAQs <img src="https://media.giphy.com/media/E1UU9Bercy12KoZMij/giphy.gif" width="35">
 
 **Q. How can I improve my chances of getting selected for GSoC?**
 
